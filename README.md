@@ -19,7 +19,7 @@ Pedro Henrique da Silva Oliveira - 12521BSI235
 - **Link do vídeo: [youtube.com/pablo-montalvao](https://www.youtube.com/@pablo-montalvao/videos)** 
 ---
 
-## Como Reproduzir os Resultados
+## Reprodução dos Resultados
 ### Opção 1 — Google Colab
 1. Faça upload do arquivo `trabalhofinalCD2v3.ipynb` no Google Colab.
 2. No menu superior, clique em **Executar tudo**.
