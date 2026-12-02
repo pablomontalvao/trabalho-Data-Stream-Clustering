@@ -16,7 +16,7 @@ Pedro Henrique da Silva Oliveira - 12521BSI235
 
 ---
 ## Vídeo da Apresentação (Parte Teórica)
-- **Link do vídeo: [youtube.com/pablo-montalvao](https://www.youtube.com/@pablo-montalvao/videos)** 
+- **Link do vídeo: [youtube.com/ParteTeórica_Vídeo](https://www.youtube.com/@pablo-montalvao/videos)** 
 ---
 
 ## Reprodução dos Resultados
