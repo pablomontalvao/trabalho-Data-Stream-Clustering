@@ -3,6 +3,7 @@
 Implementação em Python/NumPy do algoritmo **STREAM** com *k-means*++ ponderado e compressão hierárquica por níveis.
 
 Integrantes:
+
 Felipe Sérgio da Silva Freitas - 12221BSI223 
 
 Gustavo Oliveira Tundisi - 12221BSI207 
