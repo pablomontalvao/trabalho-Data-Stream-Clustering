@@ -1,5 +1,5 @@
-# FACOM32701 — Ciência de Dados II (UFU)
-## Projeto Final — Tema 2: Data Stream Clustering (STREAM)
+# FACOM32701 - Ciência de Dados II (UFU)
+## Projeto Final - Tema 2: Data Stream Clustering (STREAM)
 Implementação em Python/NumPy do algoritmo **STREAM** com *k-means*++ ponderado e compressão hierárquica por níveis.
 
 Integrantes:
@@ -30,6 +30,5 @@ pip install numpy pandas scikit-learn matplotlib river jupyter
 jupyter notebook trabalhofinalCD2v3.ipynb
 ```
 Execute todas as células sequencialmente do início ao fim.
-
 ---
 
