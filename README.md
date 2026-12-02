@@ -21,7 +21,7 @@ Pedro Henrique da Silva Oliveira - 12521BSI235
 
 ## Reprodução dos Resultados
 ### Opção 1 — Google Colab
-1. Faça upload do arquivo `trabalhofinalCD2v3.ipynb` no Google Colab.
+1. Faça upload do arquivo `STREAMCD2.ipynb` no Google Colab.
 2. No menu superior, clique em **Executar tudo**.
 
 ### Opção 2 — Execução Local (Python 3.10+)
